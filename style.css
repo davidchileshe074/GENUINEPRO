@@ -552,6 +552,29 @@ header {
 }
 
 /* -------------------------- 
+   Contact Page Classes 
+-------------------------- */
+.contact-grid { 
+    display: grid; 
+    grid-template-columns: 0.8fr 1.2fr; 
+    gap: 6rem;
+}
+
+.contact-form-card {
+    background-color: var(--concrete);
+    padding: 60px;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* -------------------------- 
    Animations 
 -------------------------- */
 .page-load {
@@ -615,6 +638,7 @@ header {
     .category-content { flex-direction: column; align-items: flex-start; gap: 2rem; padding: 40px; }
     .category-title { font-size: 2.5rem; }
     .hero-title { font-size: 5rem; }
+    .contact-grid { grid-template-columns: 1fr; gap: 4rem; }
 }
 
 @media (max-width: 768px) {
@@ -656,7 +680,9 @@ header {
         opacity: 1;
         transform: translateY(0);
         pointer-events: auto;
-    }    .nav-links a {
+    }
+
+    .nav-links a {
         font-size: 1.25rem;
         font-family: 'Playfair Display', serif;
         opacity: 0;
@@ -692,11 +718,6 @@ header {
         text-align: center;
     }
     
-    .hero-content {
-        max-width: 100%;
-        margin-bottom: 2rem;
-    }
-
     .hero-title { 
         font-size: 2.5rem; 
         line-height:1.1;
@@ -704,15 +725,6 @@ header {
         text-shadow: 0 4px 20px rgba(0,0,0,0.5);
     }
     
-    .hero-subtitle {
-        font-size: 0.75rem;
-        margin-bottom: 1rem;
-        display: block;
-        opacity: 1 !important;
-        font-weight: 700;
-        letter-spacing: 3px;
-    }
-
     .hero-bottom-info { 
         position: relative; 
         bottom: 0; 
@@ -758,6 +770,10 @@ header {
     .team-name { font-size: 1.1rem; }
     .team-info { gap: 1.2rem; }
     .team-img { width: 45px; height: 45px; }
+
+    .contact-grid { gap: 3rem; }
+    .contact-form-card { padding: 40px 20px !important; }
+    .form-grid { grid-template-columns: 1fr !important; gap: 1.5rem !important; }
     
     footer .inline-about { grid-template-columns: 1fr; gap: 2rem; }
     footer .logo { font-size: 1.6rem !important; }
