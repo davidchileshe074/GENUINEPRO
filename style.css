@@ -656,10 +656,8 @@ header {
         opacity: 1;
         transform: translateY(0);
         pointer-events: auto;
-    }
-
-    .nav-links a {
-        font-size: 1.5rem;
+    }    .nav-links a {
+        font-size: 1.25rem;
         font-family: 'Playfair Display', serif;
         opacity: 0;
         transform: translateY(10px);
@@ -680,8 +678,8 @@ header {
         font-size: 0.8rem;
     }
 
-    .hero-main { height: 70vh; min-height: 500px; padding: 0 20px; border-radius: 30px; }
-    .hero-title { font-size: 3rem; margin-bottom: 1.5rem; }
+    .hero-main { height: 60vh; min-height: 450px; padding: 0 20px; border-radius: 30px; }
+    .hero-title { font-size: 2.2rem; margin-bottom: 2rem; }
     .hero-bottom-info { 
         position: relative; 
         bottom: 0; 
@@ -690,29 +688,43 @@ header {
         text-align: left; 
         border-right: none;
         border-left: 3px solid var(--orange);
-        padding-left: 20px;
+        padding-left: 15px;
         padding-right: 0;
     }
+    .hero-bottom-info h3 { font-size: 1.4rem; }
     
-    .section-padding { padding: 80px 20px; }
+    .section-padding { padding: 60px 20px; }
+    .section-padding h2 { font-size: 2rem !important; margin-bottom: 1.5rem !important; }
+    
     .recent-projects-grid { grid-template-columns: 1fr; }
-    .project-img-wrapper { height: 300px; }
+    .project-img-wrapper { height: 280px; }
+    .project-card h4 { font-size: 1.2rem; }
     
-    .category-strip { height: auto; padding: 60px 20px; margin: 0 10px; border-radius: 30px; }
+    .category-strip { height: auto; padding: 40px 20px; margin: 0 10px; border-radius: 30px; }
     .category-content { padding: 0; }
-    .category-list { grid-template-columns: 1fr; }
+    .category-title { font-size: 2rem; }
+    .category-list li { font-size: 0.95rem; }
     
-    .case-study-item { grid-template-columns: 1fr; gap: 2rem; }
-    .case-study-img { height: 250px; }
+    .case-study-item { grid-template-columns: 1fr; gap: 2rem; padding: 30px 0; }
+    .case-study-info h3 { font-size: 1.5rem; }
+    .case-study-info p { font-size: 0.95rem; }
+    .case-study-img { height: 220px; }
     
     .inline-about { grid-template-columns: 1fr; gap: 1rem; }
-    .about-text { font-size: 1.2rem; }
-    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .about-text { font-size: 1.1rem; line-height: 1.5; }
+    .stats-grid { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .stat-item h2 { font-size: 2.2rem; }
+    .stat-item p { font-size: 0.7rem; }
     
     .section-tab-top { height: 40px; margin-top: -30px; border-radius: 30px 30px 0 0; }
     .section-tab-bottom { height: 40px; margin-bottom: -30px; border-radius: 0 0 30px 30px; }
 
-    .team-item { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+    .team-item { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 20px 0; }
+    .team-name { font-size: 1.1rem; }
+    .team-info { gap: 1.2rem; }
+    .team-img { width: 45px; height: 45px; }
     
     footer .inline-about { grid-template-columns: 1fr; gap: 2rem; }
+    footer .logo { font-size: 1.6rem !important; }
+    footer div div p { font-size: 0.8rem; }
 }
