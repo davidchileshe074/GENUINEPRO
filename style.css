@@ -11,10 +11,10 @@
     --text-muted: #71717a;
     
     --radius-pill: 100px;
-    --radius-card: 32px;
+    --radius-card: 12px;
     
-    --shadow-soft: 0 10px 40px -10px rgba(0,0,0,0.08);
-    --shadow-heavy: 0 20px 60px -15px rgba(0,0,0,0.3);
+    --shadow-soft: 0 10px 40px -10px rgba(0,0,0,0.05);
+    --shadow-heavy: 0 20px 60px -15px rgba(0,0,0,0.15);
     
     --container-width: 1400px;
 }
@@ -167,7 +167,7 @@ header {
 .hero-main {
     height: 90vh;
     min-height: 600px;
-    border-radius: 40px;
+    border-radius: 16px;
     position: relative;
     overflow: hidden;
     background-size: cover;
@@ -250,21 +250,21 @@ header {
 .section-tab-top {
     position: relative;
     background-color: var(--white);
-    height: 100px;
-    margin-top: -100px;
-    border-radius: 80px 80px 0 0;
+    height: 60px;
+    margin-top: -60px;
+    border-radius: 40px 40px 0 0;
     z-index: 10;
-    box-shadow: 0 -20px 40px rgba(0,0,0,0.05);
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.03);
 }
 
 .section-tab-bottom {
     position: relative;
     background-color: var(--white);
-    height: 100px;
-    margin-bottom: -100px;
-    border-radius: 0 0 80px 80px;
+    height: 60px;
+    margin-bottom: -60px;
+    border-radius: 0 0 40px 40px;
     z-index: 10;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
 }
 
 /* -------------------------- 
@@ -316,7 +316,7 @@ header {
 
 .project-img-wrapper {
     height: 450px;
-    border-radius: 30px;
+    border-radius: 12px;
     overflow: hidden;
     position: relative;
     margin-bottom: 1.5rem;
@@ -358,8 +358,8 @@ header {
 -------------------------- */
 .category-strip {
     height: 600px;
-    margin: 50px 20px;
-    border-radius: 40px;
+    margin: 30px 20px;
+    border-radius: 16px;
     background-size: cover;
     background-position: center;
     position: relative;
@@ -500,7 +500,7 @@ header {
 
 .case-study-img {
     height: 300px;
-    border-radius: 30px;
+    border-radius: 12px;
     overflow: hidden;
     position: relative;
     background-color: var(--concrete);
@@ -678,20 +678,55 @@ header {
         font-size: 0.8rem;
     }
 
-    .hero-main { height: 60vh; min-height: 450px; padding: 0 20px; border-radius: 30px; }
-    .hero-title { font-size: 2.2rem; margin-bottom: 2rem; }
+    .hero-main::before {
+        background: radial-gradient(circle at center, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.85) 100%);
+    }
+
+    .hero-main { 
+        height: 85vh; 
+        min-height: 550px; 
+        padding: 0 24px; 
+        border-radius: 30px; 
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+        margin-bottom: 2rem;
+    }
+
+    .hero-title { 
+        font-size: 2.5rem; 
+        line-height:1.1;
+        margin-bottom: 1.5rem; 
+        text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    }
+    
+    .hero-subtitle {
+        font-size: 0.75rem;
+        margin-bottom: 1rem;
+        display: block;
+        opacity: 1 !important;
+        font-weight: 700;
+        letter-spacing: 3px;
+    }
+
     .hero-bottom-info { 
         position: relative; 
         bottom: 0; 
         right: 0; 
-        margin-top: 3rem; 
-        text-align: left; 
+        margin-top: 2rem; 
+        text-align: center; 
         border-right: none;
-        border-left: 3px solid var(--orange);
-        padding-left: 15px;
-        padding-right: 0;
+        border-top: 1px solid rgba(255,255,255,0.3);
+        padding: 2.5rem 0 0 0;
+        max-width: 100%;
     }
-    .hero-bottom-info h3 { font-size: 1.4rem; }
+    
+    .hero-bottom-info h3 { font-size: 1.6rem; margin-bottom: 0.5rem; opacity: 1; }
+    .hero-bottom-info p { font-size: 0.95rem; opacity: 0.9 !important; line-height: 1.4; max-width: 280px; margin: 0 auto; font-weight: 500; }
     
     .section-padding { padding: 60px 20px; }
     .section-padding h2 { font-size: 2rem !important; margin-bottom: 1.5rem !important; }
